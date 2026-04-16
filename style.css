@@ -27,9 +27,6 @@ main {
   max-width: 420px;
   width: 100%;
   padding: 2rem;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
   gap: 1.5rem;
   outline: none;
 }
@@ -49,6 +46,7 @@ figure {
   object-fit: cover;
   border: 3px solid #005fcc;
   background: #e0e7ef;
+  margin: 0 auto;
 }
 
 header {
