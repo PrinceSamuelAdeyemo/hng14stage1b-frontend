@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accessible Profile Card</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <article data-testid="test-profile-card" tabindex="0">
+      <!-- Row 1: Avatar -->
+      <figure>
+        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Portrait of Jane Doe" data-testid="test-user-avatar" id="avatar-img">
+        <figcaption>
+          <label for="avatar-upload" class="visually-hidden">Upload new avatar</label>
+          <input type="file" id="avatar-upload" accept="image/*">
+        </figcaption>
+      </figure>
+      <!-- Row 2: Name -->
+      <header>
+        <h2 data-testid="test-user-name" aria-label="User Name">Samuel Adeyemo</h2>
+      </header>
+      <!-- Row 3: Remaining content -->
+      <div class="profile-content">
+        <p data-testid="test-user-bio">Front-end developer passionate about accessibility, design, and cats. Loves building inclusive web experiences.</p>
+        <div>
+          <span id="current-time" data-testid="test-user-time" aria-live="polite"></span>
+        </div>
+        <nav aria-label="Social links">
+          <ul data-testid="test-user-social-links">
+            <li><a href="https://twitter.com/janedoe" target="_blank" rel="noopener noreferrer" data-testid="test-user-social-twitter">Twitter</a></li>
+            <li><a href="https://github.com/janedoe" target="_blank" rel="noopener noreferrer" data-testid="test-user-social-github">GitHub</a></li>
+            <li><a href="https://linkedin.com/in/janedoe" target="_blank" rel="noopener noreferrer" data-testid="test-user-social-linkedin">LinkedIn</a></li>
+          </ul>
+        </nav>
+        <section aria-labelledby="hobbies-heading">
+          <h3 id="hobbies-heading">Hobbies</h3>
+          <ul data-testid="test-user-hobbies">
+            <li>Photography</li>
+            <li>Traveling</li>
+            <li>Reading</li>
+          </ul>
+        </section>
+        <section aria-labelledby="dislikes-heading">
+          <h3 id="dislikes-heading">Dislikes</h3>
+          <ul data-testid="test-user-dislikes">
+            <li>Loud noises</li>
+            <li>Clutter</li>
+            <li>Procrastination</li>
+          </ul>
+        </section>
+      </div>
+    </article>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
