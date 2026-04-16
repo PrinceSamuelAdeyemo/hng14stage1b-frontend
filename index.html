@@ -3,35 +3,35 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Accessible Profile Card</title>
+  <title>My Profile Card</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <main>
-    <article data-testid="test-profile-card" tabindex="0">
+    <article data-testid="test-profile-card" tabindex="0" class="row-container">
       <!-- Row 1: Avatar -->
-      <figure>
-        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Portrait of Jane Doe" data-testid="test-user-avatar" id="avatar-img">
+      <figure class="row1">
+        <img src="https://avatars.githubusercontent.com/u/50812882?s=400&u=fb85ecb38d49fb4a18cb952689e5825534b72489&v=4" alt="Portrait of Samuel Adeyemo" data-testid="test-user-avatar" id="avatar-img">
         <figcaption>
           <label for="avatar-upload" class="visually-hidden">Upload new avatar</label>
           <input type="file" id="avatar-upload" accept="image/*">
         </figcaption>
       </figure>
       <!-- Row 2: Name -->
-      <header>
+      <header class="row2">
         <h2 data-testid="test-user-name" aria-label="User Name">Samuel Adeyemo</h2>
       </header>
       <!-- Row 3: Remaining content -->
       <div class="profile-content">
-        <p data-testid="test-user-bio">Front-end developer passionate about accessibility, design, and cats. Loves building inclusive web experiences.</p>
+        <p data-testid="test-user-bio">Front-end developer passionate about accessibility, design, and business. Loves building inclusive web experiences.</p>
         <div>
           <span id="current-time" data-testid="test-user-time" aria-live="polite"></span>
         </div>
         <nav aria-label="Social links">
           <ul data-testid="test-user-social-links">
-            <li><a href="https://twitter.com/janedoe" target="_blank" rel="noopener noreferrer" data-testid="test-user-social-twitter">Twitter</a></li>
-            <li><a href="https://github.com/janedoe" target="_blank" rel="noopener noreferrer" data-testid="test-user-social-github">GitHub</a></li>
-            <li><a href="https://linkedin.com/in/janedoe" target="_blank" rel="noopener noreferrer" data-testid="test-user-social-linkedin">LinkedIn</a></li>
+            <li><a href="https://x.com/PrinceSamuel_A" target="_blank" rel="noopener noreferrer" data-testid="test-user-social-twitter">X/Twitter</a></li>
+            <li><a href="https://github.com/PrinceSamuelAdeyemo" target="_blank" rel="noopener noreferrer" data-testid="test-user-social-github">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/samueladeyemo/" target="_blank" rel="noopener noreferrer" data-testid="test-user-social-linkedin">LinkedIn</a></li>
           </ul>
         </nav>
         <section aria-labelledby="hobbies-heading">
